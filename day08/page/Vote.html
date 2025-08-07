@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>投票</title>
+    <style>
+        .out {
+            margin: 100px auto;
+            width: 900px;
+            height: 500px;
+            border: 2px solid gray;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .x {
+            height: 500px;
+            width: 400px;
+        }
+
+        img {
+            width: 400px;
+            border: 1px solid black;
+            margin: 50px 0;
+
+        }
+
+        input {
+            margin: 0px 100px;
+            width: 200px;
+            height: 50px;
+            text-align: center;
+            font-size: 20px;
+            border-radius: 5px;
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="out">
+        <div class="x">
+            <img src="../image/e.png">
+            <input type="button" value="0" id="a"  readonly>
+        </div>
+        <div class="x">
+            <img src="../image/w.png">
+            <input type="button" value="0" id="b" readonly>
+        </div>
+        <script src="../jquery-3.6.4.min.js"></script>
+        <script>
+            $(function () {
+                $("#a").click(function(){
+                    let value=$(this).val();
+                    value=Number(value)+1;
+                    $(this).val(value);
+                    if(Number($(this).val())===10){
+                        $(this).prop("disabled",true);
+                        $("#b").prop("disabled",true);
+                    }   
+                })
+                $("#b").click(function(){
+                    let value=$(this).val();
+                    value=Number(value)+1;
+                    $(this).val(value);
+                    if(Number($(this).val())===10){
+                        $(this).prop("disabled",true);
+                        $("#a").prop("disabled",true);
+                    }   
+                })
+            })
+        </script>
+</body>
+
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>导航条</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .out {
+            background-color: brown;
+            height: 50px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            padding: 0px 20px;
+            color: rgb(251, 237, 221);
+
+
+        }
+
+        .left {
+            width: 400px;
+
+        }
+
+        .right {
+            width: 600px;
+
+        }
+
+        .x {
+            line-height: 50px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+
+        div a {
+            color: rgb(251, 237, 221);
+            text-decoration: none;
+        }
+
+        div a:hover {
+            color: white;
+            text-decoration: overline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="out">
+        <div class="left x">
+            <div>
+                <a href="">学生</a>
+            </div>
+            <div>|</div>
+            <div>
+                <a href="">教职工</a>
+            </div>
+            <div>|</div>
+            <div><a href="">校友</a></div>
+            <div>|</div>
+            <div><a href="">访客</a></div>
+            <div>|</div>
+            <div><a href="">招聘</a></div>
+            <div>|</div>
+            <div><a href="">捐赠</a></div>
+        </div>
+        <div class="right x">
+            <div>
+                <a href="">门户</a>
+            </div>
+            <div>|</div>
+            <div>
+                <a href="">网络</a>
+            </div>
+            <div>|</div>
+            <div><a href="">邮箱</a></div>
+            <div>|</div>
+            <div><a href="">燕云直播</a></div>
+            <div>|</div>
+            <div><a href="">图书馆</a></div>
+            <div>|</div>
+            <div><a href="">医学部</a></div>
+            <div>|</div>
+            <div><a href="">领导信箱</a></div>
+
+        </div>
+    </div>
+</body>
+
+</html>

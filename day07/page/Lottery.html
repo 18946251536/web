@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>摇奖和抽奖功能</title>
+    <style>
+        input {
+            border: 2px solid rgb(157, 157, 157);
+            width: 25px;
+            height: 20px;
+            border-radius: 4px;
+        }
+
+        .btn {
+            background-color: gray;
+            width: 50px;
+            height: 30px;
+        }
+
+        .btn:hover {
+            background-color: aliceblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <input type="text" readonly id="a" value="0">
+        <input type="text" readonly id="b" value="0">
+        <input type="text" readonly id="c" value="0">
+        <input type="button" value="开始" class="btn" onclick="start(this)">
+    </div>
+
+    <script>
+        function start(obj) {
+            let a = obj.value;
+            if (a === "开始") {
+                e = setInterval("setValue()", "1");
+                obj.value = "停止";
+            } else {
+                clearInterval(e);
+                obj.value = "开始";
+            }
+
+        }
+        function setValue() {
+            random("a");
+            random("b");
+            random("c");
+        }
+
+        function random(id) {
+            document.getElementById(id).value = parseInt(Math.random() * 10);
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>行走的时钟</title>
+</head>
+
+<body onload="clock()">
+    <div id="a"></div>
+    <script>
+        function time() {
+            let d = new Date();
+            let year = d.getFullYear();
+            let month = d.getMonth();
+            let date = d.getDate();
+            let hour = d.getHours();
+            let minute = d.getMinutes();
+            let second = d.getSeconds();
+            let day = d.getDay();
+            let week = ["日", "一", "二", "三", "四", "五", "六"];
+            let str=year + "年" + month + "月" + date + "日 " 
+            + hour + ":" + minute + ":" + second + " 星期" + week[day];
+            document.getElementById("a").innerHTML=str;
+
+        }
+
+        function clock(){
+            setInterval("time()","1000");
+        }
+    </script>
+</body>
+
+</html>

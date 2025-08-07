@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电子邮局</title>
+    <style>
+        body {
+            background-image: url("../image/m3.jpg");
+            background-size: 100% auto;
+        }
+
+        .title {
+            padding-left: 30px;
+            padding-top: 20px;
+            color: chocolate;
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        span {
+            color: green;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .login {
+            position: absolute;
+            right: 100px;
+            top: 100px;
+            background-color: white;
+            width: 450px;
+            height: 550px;
+            border-radius: 15px;
+        }
+
+        .top {
+            height: 120px;
+            line-height: 120px;
+            width: 450px;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        form {
+            width: 350px;
+            margin: 0 auto;
+            color: rgb(166, 165, 167);
+        }
+
+        .input {
+            width: 350px;
+            height: 40px;
+            font-size: 20px;
+            margin: 25px auto 0px;
+            border-radius: 10px;
+            border: 3px solid rgb(195, 194, 196);
+        }
+
+        .submit {
+            width: 350px;
+            height: 50px;
+            font-size: 20px;
+            background-color: green;
+            margin: 25px auto 0;
+            color: white;
+            border-radius: 10px;
+            border: 3px solid rgb(223, 220, 226);
+        }
+
+        .submit:hover {
+            background-color: rgb(8, 164, 8);
+        }
+
+        .x {
+            width: 160px;
+            margin-top: 10px;
+            margin-left: 150px;
+            color: rgb(98, 97, 99);
+            /* border: 1px solid red; */
+        }
+
+        a {
+            color: rgb(98, 97, 99);
+            text-decoration: none;
+        }
+
+        .y {
+            width: 300px;
+            margin-left: 100px;
+            margin-top: 100px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="title"><span>126</span>你的专业电子邮局</div>
+    <div class="login">
+        <div class="top">账号登录</div>
+        <form>
+            <div><input type="text" placeholder="邮箱账号会手机号码" class="input"></div>
+            <div><input type="password" placeholder="输入密码" class="input"></div>
+            <div><input type="checkbox">30天内免费登录</div>
+            <div><input type="submit" value="登录" class="submit"></div>
+        </form>
+        <div class="x">
+            <a href="">忘记密码</a>
+            |
+            <a href="">注册新账号</a>
+        </div>
+
+        <div class="y">阅读并接受<a href="">《服务条款》</a>和<a href="">《隐私政策》</a></div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>冒泡排序</title>
+</head>
+<body>
+    <script>
+        let arrs=[23,21,4,16,8,25];
+        for(let i=0;i<arrs.length-1;i++){
+            for(let j=0;j<arrs.length-1;j++){
+                if(arrs[i]<arrs[j]){
+                    let a=arrs[j];
+                    arrs[j]=arrs[i];
+                    arrs[i]=a;
+                }
+            }
+        }
+        console.log(arrs);
+    </script>
+</body>
+</html>

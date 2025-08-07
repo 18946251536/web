@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>异步处理</title>
+</head>
+
+<body>
+    <div>姓名：<input type="text" id="name"></div>
+    <div>身份证：<input type="text" id="idnum"></div>
+    <div>年龄：<input type="age" id="age"></div>
+    <div>性别：<input type="radio" name="sex" id="men">男
+            <input type="radio" name="sex" id="women">女
+
+    </div>
+    <div>电话：<input type="text" id="tel"></div>
+    <div><input type="button" value="获取值" id="btn"></div>
+    <script src="../jquery-3.6.4.min.js"></script>
+    <script>
+        $(function () {
+            $("#btn").click(function () {
+                $.ajax({
+                    url: "user.json",
+                    type: "get",
+                    data: "json",
+                    success: function (result) {
+                        console.log(result)
+                        $("#name").val(result.name)
+                        $("#idnum").val(result.idnum)
+                        $("#age").val(result.age);
+                        $("#tel").val(result.tel);
+                        let x=result.idnum;
+                        let y=x.charAt(x.length-2);
+                        if(y%2===0){
+                            $("#women").prop("checked","checked");
+                        }else{
+                            $("#men").prop("checked","checked");
+                        }
+                    },
+                    error:function(){
+                        console.log("系统异常");
+
+                    }
+                })
+            })
+        })
+    </script>
+</body>
+
+</html>

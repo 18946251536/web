@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户注册</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-image: url("../image/bg.jpg");
+            background-repeat: no-repeat;
+            background-size: 100%;
+        }
+
+        .out {
+            width: 600px;
+            margin: 0 auto;
+        }
+
+        .title {
+            height: 50px;
+            margin-top: 20px;
+            border-radius: 10px;
+            background-color: aliceblue;
+            text-align: center;
+            line-height: 50px;
+            font-weight: 500;
+            font-size: 20px;
+        }
+
+        fieldset {
+            background-color: rgb(136, 149, 238);
+            border-radius: 5px;
+            text-align: left;
+            padding: 0 20px;
+            margin-top: 20px;
+
+        }
+
+        legend {
+            color: yellow;
+            font-size: 18px;
+            font-family: 宋体;
+        }
+
+        tr,
+        td {
+            width: 140px;
+            height: 40px;
+        }
+
+        span {
+            color: red;
+        }
+
+        .input {
+            width: 300px;
+            height: 25px;
+            border-radius: 5px;
+            border: 1px solid #076cf1;
+        }
+
+        .submit {
+            background-color: rgb(99, 195, 3);
+            border: none;
+            width: 80px;
+            height: 25px;
+            color: white;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+
+        .submit:hover {
+            background-color: rgb(57, 209, 201);
+
+        }
+
+        .reset {
+            background-color: rgb(223, 110, 5);
+            border: none;
+            width: 80px;
+            height: 25px;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .reset:hover {
+            background-color: rgb(57, 209, 201);
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="out">
+        <div class="title">
+            会员注册
+        </div>
+        <form>
+            <fieldset>
+                <legend>会员信息</legend>
+                <table>
+                    <tr>
+                        <td>会员类型 <span>*</span></td>
+                        <td>
+                            <input type="radio" name="members" value="personal" id="per" required>
+                            <label for="per">个人会员</label>
+                            <input type="radio" name="members" value="co" id="co" required>
+                            <label for="co">企业会员</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="name">会员名称 <span>*</span></label></td>
+                        <td><input type="name" placeholder="请编写会员的姓名" id="name" class="input"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="pwd">登录密码 <span>*</span></label></td>
+                        <td><input type="password" placeholder="请编写6-12位密码" id="pwd" class="input"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="age">会员年龄</label></td>
+                        <td><input type="number" placeholder="请编写会员年龄" id="age" class="input"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="time">出生日期</label></td>
+                        <td><input type="date" id="time" class="input"></td>
+                    </tr>
+                </table>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>联系方式</legend>
+                <table>
+                    <tr>
+                        <td><label for="city">所在地区 <span>*</span></label></td>
+                        <td>
+                            <input type="text" placeholder="请选择所在的区域" id="city"  class="input" list="citys">
+                            <datalist id="citys">
+                                <option value="北京市"></option>
+                                <option value="南京市"></option>
+                                <option value="南昌市"></option>
+                            </datalist>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">会员邮箱</label></td>
+                        <td><input type="email" placeholder="请编写email" id="email" class="input"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="phone">手机号码</label></td>
+                        <td><input type="tel" placeholder="请编写联系方式" id="phone" class="input"></td>
+                    </tr>
+                </table>
+            </fieldset>
+            <fieldset>
+                <legend>公司信息</legend>
+                <table>
+                    <tr>
+                        <td><label for="com">公司名称</label></td>
+                        <td><input type="text" placeholder="请编写公司名称" id="com" required class="input"></td>
+                    </tr>
+                    <tr>
+                        <td>公司类型</td>
+                        <td>
+                            <input type="checkbox" id="technology">
+                            <label for="technology">科技</label>
+                            <input type="checkbox" id="education">
+                            <label for="education">教育</label>
+                            <input type="checkbox" id="government">
+                            <label for="government">政府</label>
+                            <input type="checkbox" id="health">
+                            <label for="health">医疗</label>
+                        </td>
+                    </tr>
+                </table>
+
+                <div>
+                    <input type="submit" value="注册" class="submit">
+                    <input type="reset" value="重置" class="reset">
+                </div>
+            </fieldset>
+
+        </form>
+    </div>
+</body>
+
+</html>
